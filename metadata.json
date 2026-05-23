@@ -1,0 +1,8 @@
+{
+  "name": "Bangla Text to Speech Reader",
+  "description": "Generate high-quality Bengali text-to-speech in beautiful male or female voices with customizable speeds",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
